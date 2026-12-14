@@ -1,0 +1,71 @@
+.music-page {
+  background: linear-gradient(#fff8e9d4, #fff8e9d4), var(--light) url('public/art/paper.webp') center / 540px auto;
+}
+
+.music-hero { overflow: hidden; }
+.music-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 6fr);
+  align-items: center;
+  gap: clamp(26px, 5vw, 76px);
+  padding-block: clamp(64px, 8vw, 114px);
+}
+.music-hero .label, .guitar-project .label { color: #f0c9bc; }
+.music-hero h1 { margin-top: 15px; font-size: clamp(5rem, 10vw, 9.3rem); }
+.music-hero h1 span { color: #e3ad9f; }
+.music-hero-copy > p:not(.label) { margin: 24px 0; font: italic clamp(1.27rem, 2.1vw, 1.7rem)/1.3 var(--display); }
+.stage-link { display: inline-block; padding: 11px 14px; border: 1px solid #efd2c7a8; text-decoration: none; font-weight: 700; font-size: .89rem; }
+.stage-link:hover { background: var(--light); color: var(--wine); }
+.hero-stage-photo { margin: 0; padding: 8px; background: #f3dfc0; box-shadow: 8px 15px 34px #27071185; transform: rotate(-2deg); }
+.hero-stage-photo img { width: 100%; height: auto; aspect-ratio: 2.08; object-fit: cover; }
+
+.music-score-band { background: #f5e7d0; border-bottom: 1px solid var(--line); }
+.music-score-band .music-sheet { padding: 17px 16px 7px; background: transparent; border: 0; box-shadow: none; }
+.music-score-band .sheet-heading { padding-bottom: 12px; }
+.music-score-band .staff { margin-top: 4px; height: 112px; }
+
+.school-band { padding-block: clamp(65px, 8vw, 103px); }
+.band-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.28fr); gap: clamp(28px, 6vw, 80px); align-items: center; }
+.band-copy > p { margin-block: 20px 23px; line-height: 1.64; max-width: 52ch; }
+.band-photo { width: 100%; height: auto; max-width: 398px; aspect-ratio: 1.73; object-fit: cover; object-position: center 37%; border: 6px solid var(--cream); box-shadow: 3px 7px 15px #391b2526; }
+.stage-recording { margin: 0; padding: 10px; border: 1px solid var(--line); background: var(--cream); scroll-margin-top: 24px; }
+.stage-recording video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #231a1a; }
+.stage-recording figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 7px 14px; padding: 10px 3px 2px; font-size: .85rem; font-weight: 700; color: var(--wine); }
+.stage-recording figcaption span { font-weight: 500; }
+
+.set-list { width: 100%; margin-top: clamp(36px, 6vw, 78px); border-collapse: collapse; text-align: left; }
+.set-list caption { text-align: left; margin-bottom: 14px; font: 500 clamp(2.15rem, 4vw, 3.25rem)/1 var(--display); letter-spacing: -.045em; }
+.set-list tr { border-bottom: 1px solid var(--line); }
+.set-list thead { color: var(--wine); }
+.set-list th, .set-list td { padding: 13px 18px 13px 0; line-height: 1.48; }
+.set-list tbody th { width: 38%; font-weight: 700; }
+.set-list tbody th span { display: block; font-size: .82rem; font-weight: 500; color: var(--wine); }
+
+.instrument-section { padding-block: clamp(48px, 6vw, 78px); border-block: 1px solid var(--line); background: var(--cream); }
+.instrument-section h2 { font-size: clamp(3rem, 5.5vw, 5.65rem); }
+.instrument-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 28px 0 0; }
+.instrument-list > div { padding: 0 clamp(13px, 3.6vw, 45px); border-left: 1px solid var(--line); }
+.instrument-list > div:first-child { padding-left: 0; border-left: 0; }
+.instrument-list dt, .guitar-changes dt { font: 600 1.55rem/1.2 var(--display); }
+.instrument-list dd, .guitar-changes dd { margin: 8px 0 0; line-height: 1.57; }
+
+.guitar-project { overflow: hidden; }
+.guitar-project-inner { display: grid; position: relative; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 5vw, 75px); padding-block: clamp(58px, 7vw, 102px); }
+.guitar-project-copy h2 { margin-top: 13px; font-size: clamp(3rem, 5.9vw, 6.1rem); }
+.guitar-project-copy > p:not(.label) { margin: 20px 0 26px; max-width: 49ch; line-height: 1.65; }
+.guitar-changes { margin-bottom: 0; }
+.guitar-changes > div { padding-block: 9px; border-top: 1px solid #ffe7c955; }
+.guitar-changes dt { font-size: 1.25rem; }
+.guitar-changes dd { margin-top: 3px; }
+.guitar-project-art { justify-self: center; width: min(100%, 400px); transform: rotate(11deg); }
+
+@media (max-width: 760px) {
+  .music-hero-inner, .band-grid, .guitar-project-inner { grid-template-columns: minmax(0, 1fr); }
+  .music-hero-inner { gap: 34px; }
+  .hero-stage-photo { transform: rotate(-1deg); }
+  .music-score-band .music-sheet { padding-inline: 0; }
+  .music-score-band .staff { height: 130px; }
+  .instrument-list { grid-template-columns: 1fr; gap: 14px; }
+  .instrument-list > div { padding: 12px 0 0; border-left: 0; border-top: 1px solid var(--line); }
+  .guitar-project-art { width: min(70%, 310px); }
+}

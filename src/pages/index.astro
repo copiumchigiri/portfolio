@@ -1,0 +1,127 @@
+---
+import '../styles/home.css';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Chingun Gantsatsral's portfolio of creative technology, electronics, and music." />
+    <meta name="theme-color" content="#4c1020" />
+    <link rel="icon" href="/art/robot.webp" type="image/webp" />
+    <title>Chingun Gantsatsral — Copium</title>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="#top"><span aria-hidden="true">✳</span> COPIUM</a>
+        <div class="nav-links">
+          <a href="#top">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#music">Music</a>
+          <a href="#about">About</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="intro">
+        <div class="hero-inner wrap">
+          <div class="hero-copy">
+            <p class="label">Hey, I’m</p>
+            <h1 id="intro">
+              <span>Chingun</span>
+              <span>Gantsatsral<span class="hero-period">.</span></span>
+            </h1>
+            <p class="hero-deck">I build things at the intersection of <em>music, code, and electronics.</em></p>
+            <a class="button" href="#projects">Explore my projects</a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-circle"></div>
+            <div class="art-circle-inner"></div>
+            <span class="art-star art-star-top">✧</span>
+            <span class="art-star art-star-bottom">✦</span>
+            <img class="hero-keyboard cutout" src="/art/keyboard.webp" alt="" fetchpriority="high" />
+            <div class="pendant" data-pendant>
+              <span class="chain"></span>
+              <img class="hero-robot cutout" src="/art/robot.webp" alt="" fetchpriority="high" />
+            </div>
+            <img class="hero-guitar cutout" src="/art/guitar.webp" alt="" fetchpriority="high" />
+          </div>
+          <div class="hero-bottom">
+            <span class="label">Based in Mongolia</span>
+            <a class="label" href="#about">More about me <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </section>
+
+      <div class="score" aria-hidden="true">
+        <div class="score-track" data-score>
+          {Array.from({ length: 3 }, () => (
+            <span class="score-phrase">𝄞 &nbsp; ♪ &nbsp; ♫ &nbsp; ♪ &nbsp; ♩ &nbsp; ♬ &nbsp; ♪ &nbsp; ♫ &nbsp; ♩ &nbsp; ♪ &nbsp; ♬ &nbsp; ♫ &nbsp;</span>
+          ))}
+        </div>
+      </div>
+
+      <section class="about velvet" id="about" aria-labelledby="about-title">
+        <div class="about-inner wrap">
+          <div class="about-art" aria-hidden="true">
+            <div class="about-paper"></div>
+            <span class="about-star">✳</span>
+            <img class="cutout about-guitar" src="/art/guitar.webp" alt="" loading="lazy" />
+            <img class="cutout about-robot" src="/art/robot.webp" alt="" loading="lazy" />
+          </div>
+          <div class="about-copy">
+            <p class="label">A little about me</p>
+            <h2 id="about-title">So, who am I?</h2>
+            <p>I’m an aspiring engineer, musician, and lifelong experimenter based in Mongolia. I like making things I can touch, play, and share, whether I’m writing code, working with electronics, or picking up an instrument.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects wrap" id="projects" aria-labelledby="projects-title">
+        <p class="label">Selected work</p>
+        <h2 id="projects-title">Curiosity takes<br />many forms.</h2>
+        <article class="project">
+          <figure class="project-image">
+            <img src="/art/midi.webp" alt="" loading="lazy" />
+            <figcaption>Project illustration</figcaption>
+          </figure>
+          <div class="project-copy">
+            <p class="label">Electronics · Programming · Music</p>
+            <h3>MIDI Piano</h3>
+            <p>A music-learning project that pairs a MIDI keyboard with an ESP32 and addressable LEDs so kids can see the notes they play.</p>
+            <details>
+              <summary>How I built it</summary>
+              <p>I developed the concept and worked on the MIDI input, microcontroller programming, and LED feedback. I also introduced children to the project and helped them explore the connection between music and technology.</p>
+            </details>
+          </div>
+        </article>
+      </section>
+
+      <section class="music velvet" id="music" aria-labelledby="music-title">
+        <div class="music-inner wrap">
+          <div>
+            <p class="label">Guitar · Piano · Violin · Band</p>
+            <h2 id="music-title">Music.</h2>
+            <p>Another way I make things.</p>
+          </div>
+          <img class="cutout music-guitar" src="/art/guitar.webp" alt="" loading="lazy" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <a class="wordmark" href="#top"><span aria-hidden="true">✳</span> COPIUM</a>
+        <span>Chingun Gantsatsral</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+    <script>
+      import '../scripts/home';
+    </script>
+  </body>
+</html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Chingun Gantsatsral's portfolio of creative technology, electronics, and music." />
+    <meta name="theme-color" content="#4c1020" />
+    <title>Chingun Gantsatsral — Copium</title>
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="#top"><span aria-hidden="true">✳</span> COPIUM</a>
+        <div class="nav-links">
+          <a href="#top" aria-current="page">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="music.html">Music</a>
+          <a href="#about">About</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="intro">
+        <div class="hero-inner wrap">
+          <div class="sign-mount">
+            <div class="hanging-sign" data-hanging-sign>
+              <span class="sign-chain" aria-hidden="true"></span>
+              <span class="sign-face">Hey, I’m</span>
+            </div>
+          </div>
+          <div class="hero-copy">
+            <h1 id="intro" aria-label="Chingun (Copium) Gantsatsral">
+              <span class="hero-first-name">Chingun</span>
+              <span class="hero-nickname">(Copium)</span>
+              <span class="hero-last-name">Gantsatsral<span class="hero-period">.</span></span>
+            </h1>
+            <p class="hero-deck">I build things at the intersection of <em>music, code, and electronics.</em></p>
+            <a class="button" href="projects.html">Explore my projects</a>
+          </div>
+          <div class="hero-art">
+            <div class="portrait-stage">
+              <span class="art-star art-star-top" aria-hidden="true">✧</span>
+              <span class="art-star art-star-bottom" aria-hidden="true">✦</span>
+              <div class="orbit" aria-hidden="true">
+                <div class="orbit-arm orbit-keyboard"><div class="orbit-counter"><img class="cutout" src="public/art/keyboard.webp" alt="" /></div></div>
+                <div class="orbit-arm orbit-guitar"><div class="orbit-counter"><img class="cutout" src="public/art/guitar.webp" alt="" /></div></div>
+                <div class="orbit-arm orbit-arduino"><div class="orbit-counter"><img class="cutout" src="public/art/arduino.webp" alt="" /></div></div>
+                <div class="orbit-arm orbit-esp32"><div class="orbit-counter"><img class="cutout" src="public/art/esp32.webp" alt="" /></div></div>
+              </div>
+              <img class="hero-portrait" src="public/art/portrait-hero.png" alt="" fetchpriority="high" />
+            </div>
+          </div>
+          <div class="hero-bottom">
+            <span class="label">Based in Mongolia</span>
+            <a class="label" href="#about">More about me <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </section>
+
+      <div class="score" aria-hidden="true">
+        <div class="score-track" data-score>
+          <span class="score-phrase">𝄞 &nbsp; ♪ &nbsp; ♫ &nbsp; ♪ &nbsp; ♩ &nbsp; ♬ &nbsp; ♪ &nbsp; ♫ &nbsp; ♩ &nbsp; ♪ &nbsp; ♬ &nbsp; ♫ &nbsp;</span>
+          <span class="score-phrase">𝄞 &nbsp; ♪ &nbsp; ♫ &nbsp; ♪ &nbsp; ♩ &nbsp; ♬ &nbsp; ♪ &nbsp; ♫ &nbsp; ♩ &nbsp; ♪ &nbsp; ♬ &nbsp; ♫ &nbsp;</span>
+          <span class="score-phrase">𝄞 &nbsp; ♪ &nbsp; ♫ &nbsp; ♪ &nbsp; ♩ &nbsp; ♬ &nbsp; ♪ &nbsp; ♫ &nbsp; ♩ &nbsp; ♪ &nbsp; ♬ &nbsp; ♫ &nbsp;</span>
+        </div>
+      </div>
+
+      <section class="about velvet" id="about" aria-labelledby="about-title">
+        <div class="about-inner wrap">
+          <div class="about-art">
+            <div class="about-paper" aria-hidden="true"></div>
+            <img class="about-portrait" src="public/art/portrait-about.png" alt="" loading="lazy" />
+          </div>
+          <div class="about-copy">
+            <p class="label">A little about me</p>
+            <h2 id="about-title">So, who am I?</h2>
+            <p>I’m an aspiring engineer, musician, and lifelong experimenter based in Mongolia. I like making things I can touch, play, and share, whether I’m writing code, working with electronics, or picking up an instrument.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects wrap" id="projects" aria-labelledby="projects-title">
+        <p class="label">Selected work</p>
+        <h2 id="projects-title">Curiosity takes<br />many forms.</h2>
+        <article class="project">
+          <figure class="project-image">
+            <img src="public/projects/led-piano.webp" alt="LED grid and MIDI keyboard set up on the Demo Day table" loading="lazy" />
+            <figcaption>LED Piano at School Demo Day</figcaption>
+          </figure>
+          <div class="project-copy">
+            <p class="label">Electronics · Programming · Music</p>
+            <h3>LED Piano</h3>
+            <p>A practice aid I built for my sister. A grid of 375 LEDs guides falling notes to the right keys on a physical MIDI keyboard.</p>
+            <details>
+              <summary>How I built it</summary>
+              <p>I wired the LED grid, laser-cut the acrylic housing, and wrote the browser app and ESP32 firmware. In practice mode, the cues wait for the player to press the expected notes.</p>
+            </details>
+            <a class="project-page-link" href="projects.html#led-piano">Read the LED Piano project notes</a>
+          </div>
+        </article>
+      </section>
+
+      <section class="music velvet" id="music" aria-labelledby="music-title">
+        <div class="music-inner wrap">
+          <div class="music-intro">
+            <div>
+              <p class="label">Guitar · Piano · Violin · Band</p>
+              <h2 id="music-title">Music.</h2>
+            </div>
+            <p><a href="music.html">Explore music and performances</a></p>
+          </div>
+          <div class="music-sheet">
+            <div class="sheet-heading">
+              <p id="score-help">Turn on sound, then hover over the notes to play. You can also click a note or play it with the keyboard.</p>
+              <button class="sound-toggle" type="button" aria-pressed="false" hidden data-sound-toggle>
+                <span class="sound-dot" aria-hidden="true"></span>
+                <span data-sound-label>Turn on sound</span>
+              </button>
+            </div>
+            <div class="staff" role="group" aria-label="Playable treble staff" aria-describedby="score-help" data-playable-staff>
+              <span class="staff-clef" aria-hidden="true">𝄞</span>
+            </div>
+            <p class="score-status" role="status" data-score-status></p>
+            <noscript><p>Enable JavaScript to play the notes.</p></noscript>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <a class="wordmark" href="#top"><span aria-hidden="true">✳</span> COPIUM</a>
+        <span>Chingun Gantsatsral</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+    <script src="home.js" defer></script>
+    <script src="score.js" defer></script>
+  </body>
+</html>

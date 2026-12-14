@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Five engineering projects by Chingun Gantsatsral, from a joystick-controlled maze to a piano with falling LED cues." />
+    <meta name="theme-color" content="#4c1020" />
+    <title>Projects — Chingun Gantsatsral</title>
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="projects.css" />
+  </head>
+  <body class="projects-page" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="index.html"><span aria-hidden="true">✳</span> COPIUM</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+          <a href="music.html">Music</a>
+          <a href="index.html#about">About</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="work-gallery wrap" aria-labelledby="work-title" id="gallery">
+        <header class="work-intro">
+          <h1 id="work-title">Projects<span>.</span></h1>
+          <p>Things I’ve built with code, circuits, and whatever was on the workbench.</p>
+        </header>
+        <canvas class="wire-divider" aria-hidden="true" data-wires></canvas>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <a href="#led-piano" aria-labelledby="card-led-piano">
+              <img class="work-photo photo-piano" src="public/projects/led-piano.webp" alt="" fetchpriority="high" />
+              <div class="work-text">
+                <p class="label">2026 · Music technology</p>
+                <h2 id="card-led-piano">LED Piano</h2>
+                <p>Falling LED cues that guide you to the right key on a real MIDI keyboard.</p>
+                <span class="work-link">Read project notes</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card">
+            <a href="#iron-man" aria-labelledby="card-iron-man">
+              <img class="work-photo photo-helmet" src="public/projects/iron-man.webp" alt="" />
+              <div class="work-text">
+                <p class="label">2025 · 3D printing</p>
+                <h2 id="card-iron-man">Iron Man Helmet</h2>
+                <p>A wearable 3D-printed helmet with a faceplate that opens and closes.</p>
+                <span class="work-link">Read project notes</span>
+              </div>
+            </a>
+          </article>
+
+          <canvas class="wire-divider" aria-hidden="true" data-wires></canvas>
+
+          <article class="work-card">
+            <a href="#nest-demo-day" aria-labelledby="card-nest">
+              <img class="work-photo photo-nest" src="public/projects/nest-demo-day.webp" alt="" loading="lazy" />
+              <div class="work-text">
+                <p class="label">2025 · Lighting and fabrication</p>
+                <h2 id="card-nest">NEST Demo Day LED Sign</h2>
+                <p>Illuminated letters my team and I built for our school’s Demo Day stage.</p>
+                <span class="work-link">Read project notes</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="work-card">
+            <a href="#piano-staircase" aria-labelledby="card-staircase">
+              <img class="work-photo photo-staircase" src="public/projects/piano-staircase.webp" alt="" loading="lazy" />
+              <div class="work-text">
+                <p class="label">2024 · Sensors and interaction</p>
+                <h2 id="card-staircase">Piano Staircase</h2>
+                <p>A musical staircase prototype that became a gesture-controlled lightbar.</p>
+                <span class="work-link">Read project notes</span>
+              </div>
+            </a>
+          </article>
+
+          <canvas class="wire-divider" aria-hidden="true" data-wires></canvas>
+
+          <article class="work-card work-card-wide">
+            <a href="#tilt-maze" aria-labelledby="card-maze">
+              <img class="work-photo photo-maze" src="public/projects/tilt-maze.webp" alt="" loading="lazy" />
+              <div class="work-text">
+                <p class="label">Arduino · Mechanical controls</p>
+                <h2 id="card-maze">Joystick-Controlled Tilt Maze</h2>
+                <p>My first hardware project. Two servos tilt the board while you steer a ball with a joystick.</p>
+                <span class="work-link">Read project notes</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="work-notes" aria-labelledby="notes-title">
+        <header class="notes-banner velvet">
+          <div class="wrap notes-banner-inner">
+            <h2 id="notes-title">Build notes.</h2>
+            <a href="#gallery">Back to all projects</a>
+          </div>
+        </header>
+
+        <div class="wrap notes-list">
+          <article class="build-note" id="led-piano" aria-labelledby="led-piano-title">
+            <header>
+              <p class="label">April–May 2026 · Solo build</p>
+              <h3 id="led-piano-title">LED Piano</h3>
+              <p class="note-summary">I built this for my sister so she could follow falling notes right down to the keys she was practicing.</p>
+            </header>
+            <div class="note-grid">
+              <figure>
+                <img src="public/projects/led-piano-test.webp" alt="Blue LEDs lit on a partial grid above the physical MIDI keyboard" loading="lazy" />
+                <figcaption>An early test with a partial LED grid and the browser preview.</figcaption>
+              </figure>
+              <div class="note-copy">
+                <h4>How it works</h4>
+                <p>A browser app reads a MIDI file and sends display updates to an ESP32 over Web Serial. The ESP32 drives a 25 × 15 LED grid above a 25-key keyboard. In <em>Wait for note</em> mode, the app pauses until Web MIDI reports the expected key presses.</p>
+                <h4>What I built</h4>
+                <p>I wired the grid, laser-cut the acrylic housing, and wrote the browser app and firmware. I presented the prototype at School Demo Day on May 9, 2026. For a next version, I’d make the light unit run without a Mac and simplify the setup.</p>
+                <a href="https://github.com/copiumchigiri/led-piano">View the LED Piano source on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <canvas class="wire-divider" aria-hidden="true" data-wires></canvas>
+
+          <article class="build-note" id="iron-man" aria-labelledby="iron-man-title">
+            <header>
+              <p class="label">October 2025 · Build with a friend</p>
+              <h3 id="iron-man-title">Iron Man Helmet</h3>
+              <p class="note-summary">A friend and I wanted a working Iron Man helmet we could wear for Halloween.</p>
+            </header>
+            <div class="note-grid">
+              <figure class="note-photo-tall">
+                <img src="public/projects/iron-man-open.webp" alt="Red and gold helmet with its faceplate lifted above the opening" loading="lazy" />
+                <figcaption>Checking the faceplate’s travel on the workbench.</figcaption>
+              </figure>
+              <div class="note-copy">
+                <h4>How we built it</h4>
+                <p>We printed the faceplate, jaw, top, and back as separate pieces and assembled them into a wearable shell. We tested the mount by lifting the faceplate above the opening and closing it again.</p>
+                <h4>What we finished</h4>
+                <p>We painted the shell red and gold and wore the costume for Halloween. The print seams were still visible, but the moving faceplate was working by the deadline.</p>
+                <a href="https://youtu.be/nUZcLScyv3o">Watch the costume demo</a>
+              </div>
+            </div>
+          </article>
+
+          <canvas class="wire-divider" aria-hidden="true" data-wires></canvas>
+
+          <article class="build-note" id="nest-demo-day" aria-labelledby="nest-demo-day-title">
+            <header>
+              <p class="label">March–May 2025 · Team build</p>
+              <h3 id="nest-demo-day-title">NEST Demo Day LED Sign</h3>
+              <p class="note-summary">We built a set of colorful 20–25 cm letters that could be read from across the room.</p>
+            </header>
+            <div class="note-grid">
+              <figure class="note-photo-tall">
+                <img src="public/projects/nest-letter.webp" alt="The letter D on the workbench with an acrylic face and curved sidewall" loading="lazy" />
+                <figcaption>One letter housing before the full sign went onstage.</figcaption>
+              </figure>
+              <div class="note-copy">
+                <h4>How it works</h4>
+                <p>LED strips fit inside each letter on a CNC-cut backplate. Laser-cut acrylic diffuses the light, and 3D-printed pieces form the curved sidewalls. We split the letters into groups driven by several Arduinos.</p>
+                <h4>My role</h4>
+                <p>I designed the cutouts in LightBurn, wrote the Arduino code with FastLED, and helped solder and assemble the letters. After Demo Day, the sign was mounted in the school entrance.</p>
+              </div>
+            </div>
+          </article>
+
+          <canvas class="wire-divider" aria-hidden="true" data-wires></canvas>
+
+          <article class="build-note" id="piano-staircase" aria-labelledby="piano-staircase-title">
+            <header>
+              <p class="label">March–May 2024 · School group project</p>
+              <h3 id="piano-staircase-title">Piano Staircase</h3>
+              <p class="note-summary">I planned a staircase you could play by walking up it. What I took to Demo Day was a lightbar you could play with your hand.</p>
+            </header>
+            <div class="note-grid">
+              <figure class="note-diagram">
+                <img src="public/projects/piano-staircase-sketch.webp" alt="Wiring sketch connecting eight ultrasonic sensors and an LED strip to an Arduino Mega" loading="lazy" />
+                <figcaption>My wiring sketch for the original eight-zone setup.</figcaption>
+              </figure>
+              <div class="note-copy">
+                <h4>How it changed</h4>
+                <p>The Arduino used ultrasonic distance sensors to decide which LED sections to light. When adding a DFPlayer Mini made the audio unreliable, I reused the working sensors and LEDs in a gesture-controlled lightbar.</p>
+                <h4>My role</h4>
+                <p>I designed, wired, programmed, and built the prototype for our group. At Demo Day on May 4, visitors could move a hand along the sensors and see different sections light up in color.</p>
+              </div>
+            </div>
+          </article>
+
+          <canvas class="wire-divider" aria-hidden="true" data-wires></canvas>
+
+          <article class="build-note" id="tilt-maze" aria-labelledby="tilt-maze-title">
+            <header>
+              <p class="label">First hardware build</p>
+              <h3 id="tilt-maze-title">Joystick-Controlled Tilt Maze</h3>
+              <p class="note-summary">I wanted to turn joystick input into something I could physically play.</p>
+            </header>
+            <div class="note-grid">
+              <figure>
+                <img src="public/projects/tilt-maze.webp" alt="Hand steering a blue maze board with a wired joystick" loading="lazy" />
+                <figcaption>The assembled maze during a joystick test.</figcaption>
+              </figure>
+              <div class="note-copy">
+                <h4>How it works</h4>
+                <p>An Arduino Uno reads the joystick’s two analog signals and maps them to two servo angles. Each servo tilts a different axis, letting the player use gravity to guide the ball through the maze.</p>
+                <h4>What I learned</h4>
+                <p>I built the two-axis platform and used mBlock to program and tune it. Testing with the ball showed where small joystick movements tilted the board too far, so I adjusted the sensitivity and capped the servos’ travel.</p>
+                <a href="https://youtu.be/19fVoDeUWTA">Watch the maze demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <a class="wordmark" href="index.html"><span aria-hidden="true">✳</span> COPIUM</a>
+        <span>Chingun Gantsatsral</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+    <script src="projects.js" defer></script>
+  </body>
+</html>

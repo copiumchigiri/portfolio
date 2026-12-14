@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Chingun Gantsatsral’s school band performances, instruments, and electric guitar project." />
+    <meta name="theme-color" content="#4c1020" />
+    <title>Music — Chingun Gantsatsral</title>
+    <link rel="stylesheet" href="home.css" />
+    <link rel="stylesheet" href="music.css" />
+  </head>
+  <body class="music-page" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav wrap" aria-label="Main navigation">
+        <a class="wordmark" href="index.html"><span aria-hidden="true">✳</span> COPIUM</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="music.html" aria-current="page">Music</a>
+          <a href="index.html#about">About</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="music-hero velvet" aria-labelledby="music-title">
+        <div class="wrap music-hero-inner">
+          <div class="music-hero-copy">
+            <p class="label">Guitar · Piano · Violin</p>
+            <h1 id="music-title">Music<span>.</span></h1>
+            <p>Another way I make things.</p>
+            <a class="stage-link" href="#stage-recording">Watch us onstage</a>
+          </div>
+          <figure class="hero-stage-photo">
+            <img src="public/music/band-onstage.webp" alt="The school band playing under blue lights on the school stage" width="1500" height="692" fetchpriority="high" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="music-score-band" aria-label="Interactive sheet music">
+        <div class="wrap">
+          <div class="music-sheet">
+            <div class="sheet-heading">
+              <p id="score-help">Turn on sound, then hover over the notes to play. You can also click a note or play it with the keyboard.</p>
+              <button class="sound-toggle" type="button" aria-pressed="false" hidden data-sound-toggle>
+                <span class="sound-dot" aria-hidden="true"></span>
+                <span data-sound-label>Turn on sound</span>
+              </button>
+            </div>
+            <div class="staff" role="group" aria-label="Playable treble staff" aria-describedby="score-help" data-playable-staff>
+              <span class="staff-clef" aria-hidden="true">𝄞</span>
+            </div>
+            <p class="score-status" role="status" data-score-status></p>
+            <noscript><p>Enable JavaScript to play the notes.</p></noscript>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap school-band" aria-labelledby="band-title">
+        <div class="band-grid">
+          <div class="band-copy">
+            <h2 id="band-title">School band.</h2>
+            <p>At the start of the 2026 school year, I reached out to classmates and started the band I’d always wanted to play in. I play lead guitar and sing backing vocals, and I choose our songs and work out who plays each part.</p>
+            <img class="band-photo" src="public/music/school-band.webp" alt="Five members of the school band posing together in the rehearsal room" width="1500" height="1125" loading="lazy" />
+          </div>
+
+          <figure class="stage-recording" id="stage-recording">
+            <video controls playsinline preload="none" poster="public/music/stage-poster.webp" aria-label="School band stage recording from August 31, 2026">
+              <source src="public/music/school-band-stage.mp4" type="video/mp4" />
+              <a href="public/music/school-band-stage.mp4">Open the stage recording</a>
+            </video>
+            <figcaption>Stage recording <span>August 31, 2026</span></figcaption>
+          </figure>
+        </div>
+
+        <table class="set-list">
+          <caption>What we played</caption>
+          <thead>
+            <tr><th scope="col">Event</th><th scope="col">Set</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">School opening <span>September 1, 2026 · First performance</span></th>
+              <td>“1983-86” by The Lemons</td>
+            </tr>
+            <tr>
+              <th scope="row">Teachers’ Day <span>October 2026</span></th>
+              <td>“Light Within” by The Colors Mongolia, with a classmate on violin</td>
+            </tr>
+            <tr>
+              <th scope="row">Halloween <span>October 2026</span></th>
+              <td>“I Was Made for Lovin’ You” by KISS</td>
+            </tr>
+            <tr>
+              <th scope="row">School talent show <span>2026 school year</span></th>
+              <td>“1983-86” and “Monad” by The Lemons</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="instrument-section" aria-labelledby="instrument-title">
+        <div class="wrap">
+          <h2 id="instrument-title">What I play.</h2>
+          <dl class="instrument-list">
+            <div>
+              <dt>Guitar</dt>
+              <dd>I taught myself guitar and have been playing for about ten years.</dd>
+            </div>
+            <div>
+              <dt>Piano</dt>
+              <dd>I took piano lessons through 4goodness for about five years.</dd>
+            </div>
+            <div>
+              <dt>Violin</dt>
+              <dd>I’ve been teaching myself for about two years. It’s the instrument I’m still least confident playing.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="guitar-project velvet" aria-labelledby="guitar-project-title">
+        <div class="wrap guitar-project-inner">
+          <div class="guitar-project-copy">
+            <p class="label">In progress</p>
+            <h2 id="guitar-project-title">Electric guitar modification.</h2>
+            <p>Playing lead guitar got me curious about what I could change on the instrument itself. I’m starting with an inexpensive electric guitar and working toward a setup I’d want to play.</p>
+            <dl class="guitar-changes">
+              <div><dt>Locking tuners</dt><dd>Clamp the strings at the posts.</dd></div>
+              <div><dt>Floyd Rose tremolo</dt><dd>Use the arm to raise or lower pitch.</dd></div>
+              <div><dt>SSH pickup layout</dt><dd>Keep the neck and middle single-coils and put a humbucker at the bridge.</dd></div>
+            </dl>
+          </div>
+          <img class="guitar-project-art cutout" src="public/art/guitar.webp" alt="" loading="lazy" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <a class="wordmark" href="index.html"><span aria-hidden="true">✳</span> COPIUM</a>
+        <span>Chingun Gantsatsral</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+    <script src="score.js" defer></script>
+  </body>
+</html>
